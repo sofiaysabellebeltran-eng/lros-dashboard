@@ -13,7 +13,7 @@ export default function Dashboard() {
     
     setLoading(true);
     try {
-      const res = await axios.post('http://localhost:8000/chat', {
+      const res = await axios.post('https://lros-backend-slgg.onrender.com/chat', {
         message: message
       });
       setResponse(res.data.response);
@@ -27,13 +27,13 @@ export default function Dashboard() {
 
   return (
     <div className="bg-gray-900 min-h-screen p-6">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-4xl mx-auto">
         <div className="mb-8">
           <h1 className="text-3xl font-bold text-white">LROS Executive Dashboard</h1>
           <p className="text-gray-400">Real‑time telemetry & governance</p>
         </div>
 
-        {/* CHAT SECTION - ADDED */}
+        {/* Chat Section */}
         <div className="bg-gray-800 rounded-lg p-6 mb-8">
           <h2 className="text-xl font-semibold text-white mb-4">AI Assistant</h2>
           <div className="flex gap-4">
@@ -62,7 +62,7 @@ export default function Dashboard() {
           )}
         </div>
 
-        {/* KPI CARDS */}
+        {/* KPI Cards */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
           <div className="bg-gray-800 rounded-lg p-4">
             <p className="text-gray-400 text-sm">Total Assets Under Management</p>
@@ -82,7 +82,7 @@ export default function Dashboard() {
           </div>
         </div>
 
-        {/* AUDIT LOG TABLE */}
+        {/* Audit Log Table */}
         <div className="bg-gray-800 rounded-lg p-6">
           <h2 className="text-xl font-semibold text-white mb-4">Recent Audit Logs</h2>
           <table className="w-full text-left">
@@ -95,17 +95,17 @@ export default function Dashboard() {
             </thead>
             <tbody>
               <tr className="border-b border-gray-700">
-                <td className="py-2 text-gray-300">2026-03-24 10:00</td>
+                <td className="py-2 text-gray-300">2026-03-25 10:00</td>
                 <td className="py-2 text-gray-300">safemed@lros.com</td>
                 <td className="py-2 text-gray-300">Login</td>
               </tr>
               <tr className="border-b border-gray-700">
-                <td className="py-2 text-gray-300">2026-03-24 09:45</td>
+                <td className="py-2 text-gray-300">2026-03-25 09:45</td>
                 <td className="py-2 text-gray-300">partner@adipolabs.com</td>
                 <td className="py-2 text-gray-300">File upload</td>
               </tr>
               <tr>
-                <td className="py-2 text-gray-300">2026-03-24 09:30</td>
+                <td className="py-2 text-gray-300">2026-03-25 09:30</td>
                 <td className="py-2 text-gray-300">team@lros.com</td>
                 <td className="py-2 text-gray-300">Contract simulation</td>
               </tr>
